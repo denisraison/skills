@@ -1,0 +1,9 @@
+id,region,amount
+1,AU,100.50
+2,NZ,abc
+3,US,20
+,AU,5
+4,BR,10
+5,NZ,10.005
+6,AU,-3
+8,AU,0.004

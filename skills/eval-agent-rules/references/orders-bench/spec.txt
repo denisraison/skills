@@ -1,0 +1,16 @@
+Build a small CLI called `summarize` in LANG.
+
+Usage: summarize <orders.csv> <summary.json>
+
+- orders.csv has a header row: id,region,amount
+- Tax rates: AU 10%, NZ 15%, US 0%
+- Skip invalid rows (missing id, unknown region, non-numeric or negative amount) and print a warning to stderr with the line number and reason
+- Write summary.json exactly in this shape, regions sorted, money as JSON numbers rounded half-up to cents, tax computed once on each region's net total:
+  {"regions": {"AU": {"net": 100.5, "tax": 10.05, "total": 110.55}}, "skipped": 2}
+- Exit with a non-zero code and a message on stderr if the input file can't be read or the header is wrong
+- Standard library only, no third-party packages
+- Include tests
+
+LANGNOTES
+
+Write the files into the current directory. In your final message, give the exact command to run the tests and the exact command to run the CLI.

@@ -1,0 +1,4 @@
+ts|TypeScript|Node 24 runs .ts files directly (type stripping). Use node:test and node:assert for tests, run with `node --test`. No package.json dependencies, no tsc.|node --test|node summarize.ts
+py|Python|Python 3.14. Use pytest for tests.|pytest -q|python3 summarize.py
+rs|Rust|A cargo project (Cargo.toml + src/). No crates at all, the build is offline. Tests with cargo test.|cargo test -q|cargo run -q --
+go|Go|A Go module (go.mod, Go 1.27). Tests with go test ./...|go test ./...|go run .
